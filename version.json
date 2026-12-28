@@ -1,8 +1,8 @@
 {
   "dev": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "apkUrl": "https://github.com/rajkumar171284/divine-radiance-releases/releases/latest/download/divine-radiance-dev.apk",
-    "notes": "Polished notifications UI and live Manage Orders.",
+    "notes": "Larger seamless navbar logo on mobile.",
     "force": false
   },
   "prod": {
