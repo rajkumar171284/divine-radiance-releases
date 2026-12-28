@@ -1,8 +1,8 @@
 {
   "dev": {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "apkUrl": "https://github.com/rajkumar171284/divine-radiance-releases/releases/latest/download/divine-radiance-dev.apk",
-    "notes": "New Divine Radiance app icon, branded splash & launch animation, and mobile menu scroll fix.",
+    "notes": "Crisp HD Divine Radiance app icon, richer maroon gradient, and seamless maroon Android launch screen.",
     "force": false,
     "versionCode": 3
   },
