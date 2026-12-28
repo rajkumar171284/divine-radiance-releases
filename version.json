@@ -1,0 +1,14 @@
+{
+  "dev": {
+    "version": "1.0.1",
+    "apkUrl": "https://github.com/rajkumar171284/divine-radiance-releases/releases/latest/download/divine-radiance-dev.apk",
+    "notes": "Polished notifications UI and live Manage Orders.",
+    "force": false
+  },
+  "prod": {
+    "version": "1.0.0",
+    "apkUrl": "https://github.com/rajkumar171284/divine-radiance-releases/releases/latest/download/divine-radiance.apk",
+    "notes": "Latest Divine Radiance release.",
+    "force": false
+  }
+}
